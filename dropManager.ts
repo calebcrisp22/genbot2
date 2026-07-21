@@ -72,7 +72,7 @@ async function runDrop(client: Client): Promise<void> {
 
   const embed = new EmbedBuilder()
     .setColor(Colors.Gold)
-    .setTitle('🎰 Free Drop!')
+    .setTitle('Free Drop!')
     .setDescription('An account has been dropped! Be the first to claim it.')
     .setFooter({ text: `Generator • ${db.dropStock.length} items remaining` })
     .setTimestamp();

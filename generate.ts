@@ -14,7 +14,7 @@ export const data = new SlashCommandBuilder()
     opt
       .setName('category')
       .setDescription('Account category')
-      .addChoices({ name: 'Free', value: 'Free' }, { name: 'Premium', value: 'Premium' })
+      .addChoices({ name: 'Premium', value: 'Premium' })
   );
 
 export async function execute(interaction: ChatInputCommandInteraction): Promise<void> {
@@ -85,7 +85,7 @@ export async function execute(interaction: ChatInputCommandInteraction): Promise
   try {
     const dmEmbed = new EmbedBuilder()
       .setColor(category === 'Premium' ? 0x5865f2 : Colors.Green)
-      .setTitle(`🎁 Your ${category} Account`)
+      .setTitle(`Your ${category} Account`)
       .setDescription(`\`\`\`${account}\`\`\``)
       .setFooter({ text: 'Keep this account safe — do not share it.' })
       .setTimestamp();

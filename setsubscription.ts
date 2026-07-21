@@ -17,7 +17,7 @@ export const data = new SlashCommandBuilder()
       .setName('type')
       .setDescription('Subscription type')
       .setRequired(true)
-      .addChoices({ name: 'Premium', value: 'Premium' }, { name: 'Free', value: 'Free' })
+      .addChoices({ name: 'Premium', value: 'Premium' })
   )
   .addStringOption(opt =>
     opt
@@ -69,7 +69,7 @@ export async function execute(interaction: ChatInputCommandInteraction): Promise
   try {
     const dmEmbed = new EmbedBuilder()
       .setColor(0x5865f2)
-      .setTitle(`💎 ${type} Subscription Activated!`)
+      .setTitle(`${type} Subscription Activated!`)
       .setDescription(`You now have **${type}** access to the account generator!`)
       .addFields(
         { name: '🕰️ Duration', value: durationDisplay },
@@ -91,7 +91,7 @@ export async function execute(interaction: ChatInputCommandInteraction): Promise
     embeds: [
       new EmbedBuilder()
         .setColor(Colors.Green)
-        .setTitle('✅ Subscription Set')
+        .setTitle('Subscription Set')
         .addFields(
           { name: 'User', value: `${target}`, inline: true },
           { name: 'Type', value: type, inline: true },
