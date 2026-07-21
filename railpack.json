@@ -1,0 +1,4 @@
+{
+  "buildCommand": "node ./build.mjs",
+  "startCommand": "node --enable-source-maps ./dist/index.mjs"
+}
