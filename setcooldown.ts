@@ -16,7 +16,7 @@ export const data = new SlashCommandBuilder()
       .setName('category')
       .setDescription('Category to set cooldown for')
       .setRequired(true)
-      .addChoices({ name: 'Free', value: 'Free' }, { name: 'Premium', value: 'Premium' })
+      .addChoices({ name: 'Premium', value: 'Premium' })
   )
   .addStringOption(opt =>
     opt

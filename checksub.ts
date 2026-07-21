@@ -23,7 +23,7 @@ export async function execute(interaction: ChatInputCommandInteraction): Promise
   if (!sub || !active) {
     embed
       .setColor(Colors.Red)
-      .setTitle('❌ No Active Subscription')
+      .setTitle('No Active Subscription')
       .setDescription(`${target} does not have an active subscription.`);
   } else {
     const permanent = sub.expiresAt === 0;
@@ -33,13 +33,13 @@ export async function execute(interaction: ChatInputCommandInteraction): Promise
 
     embed
       .setColor(0x5865f2)
-      .setTitle('💎 Active Subscription')
+      .setTitle('Active Subscription')
       .setDescription(`${target} has an active **${sub.type}** subscription.`)
       .addFields(
-        { name: '📦 Type', value: sub.type, inline: true },
-        { name: '🕰️ Duration Left', value: durationDisplay, inline: true },
-        { name: '⏳ Time Left', value: timeLeftDisplay },
-        { name: '👤 Granted By', value: sub.grantedBy }
+        { name: 'Type', value: sub.type, inline: true },
+        { name: 'Duration Left', value: durationDisplay, inline: true },
+        { name: 'Time Left', value: timeLeftDisplay },
+        { name: 'Granted By', value: sub.grantedBy }
       );
   }
 
