@@ -84,11 +84,9 @@ export async function execute(interaction: ChatInputCommandInteraction): Promise
   let dmSent = true;
   try {
     const dmEmbed = new EmbedBuilder()
-      .setColor(category === 'Premium' ? 0x5865f2 : Colors.Green)
-      .setTitle(`🎁 Your ${category} Account`)
+      .setColor(0x5865f2)
       .setDescription(`\`\`\`${account}\`\`\``)
-      .setFooter({ text: 'Keep this account safe — do not share it.' })
-      .setTimestamp();
+      .setImage(db.settings.genImage || null);
     await interaction.user.send({ embeds: [dmEmbed] });
   } catch {
     dmSent = false;
